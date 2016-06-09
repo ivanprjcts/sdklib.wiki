@@ -17,7 +17,7 @@ Welcome to the sdklib wiki!
 | CONNECT | [rfc7231](https://tools.ietf.org/html/rfc7231) | Yes| Yes | No | No | No |
 | OPTIONS | [rfc7231](https://tools.ietf.org/html/rfc7231) | No | Yes | Yes | Yes | No |
 | TRACE | [rfc7231](https://tools.ietf.org/html/rfc7231) | No | Yes | Yes | Yes | No |
-| PATCH | [rfc7231](https://tools.ietf.org/html/rfc7231) | Yes| Yes | No | No | Yes|
+| PATCH | [rfc5789](https://tools.ietf.org/html/rfc5789) | Yes| Yes | No | No | Yes|
 
 ## Future work ##
 
